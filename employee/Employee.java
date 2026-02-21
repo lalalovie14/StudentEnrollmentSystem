@@ -10,6 +10,12 @@ public class Employee {
     }
 
     public Employee(int id){
+        System.out.println(id);
         employeeID = id;
+    }
+
+    public Employee(int id, String Name){
+        employeeID = id;
+        employeeName = Name;
     }
 }
